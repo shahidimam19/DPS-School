@@ -1,0 +1,154 @@
+.curriculumList {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.curriculumCard {
+    display: grid;
+    grid-template-columns: minmax(180px, 220px) 1fr;
+    gap: 32px;
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 32px 36px;
+    box-shadow: var(--shadow);
+    align-items: start;
+    transition: all 0.2s ease;
+}
+
+.curriculumCard:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.classLabel {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white;
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
+.desc {
+    color: var(--gray-600);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.subjects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.subjectTag {
+    background: #eef2ff;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 100px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.examSection {
+    background: var(--gray-50);
+}
+
+.examCard {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.examCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.examIcon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.examCard h4 {
+    font-size: 17px;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.examWhen {
+    background: var(--accent);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 100px;
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 10px;
+}
+
+.examCard p {
+    color: var(--gray-500);
+    font-size: 14px;
+}
+
+.activityCard {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.activityCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-bottom-color: var(--accent);
+}
+
+.actIcon {
+    font-size: 40px;
+    margin-bottom: 14px;
+}
+
+.activityCard h4 {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.activityCard p {
+    color: var(--gray-500);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .curriculumCard {
+        grid-template-columns: 1fr;
+        padding: 24px 20px;
+    }
+
+    .classLabel {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .curriculumCard {
+        padding: 20px 16px;
+    }
+}

@@ -1,0 +1,176 @@
+.footer {
+    background: var(--primary-dark);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footerMain {
+    padding: 70px 0 50px;
+}
+
+.footerGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+}
+
+.footerLogo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.logoIcon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: white;
+    flex-shrink: 0;
+}
+
+.schoolName {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+}
+
+.tagline {
+    font-size: 12px;
+    color: var(--accent-light);
+}
+
+.about {
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 20px;
+}
+
+.socialLinks {
+    display: flex;
+    gap: 10px;
+}
+
+.socialBtn {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+.socialBtn:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+}
+
+.colTitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+}
+
+.linkList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linkList a {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.linkList a:hover {
+    color: var(--accent-light);
+    padding-left: 6px;
+}
+
+.contactInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contactItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.contactIcon {
+    font-size: 16px;
+    margin-top: 1px;
+    flex-shrink: 0;
+}
+
+.footerBottom {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 18px 0;
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+@media (max-width: 1024px) {
+    .footerGrid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footerGrid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footerMain {
+        padding: 50px 0 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footerGrid {
+        gap: 28px;
+    }
+
+    .footerMain {
+        padding: 40px 0 24px;
+    }
+
+    .schoolName {
+        font-size: 15px;
+    }
+
+    .about {
+        font-size: 13px;
+    }
+}

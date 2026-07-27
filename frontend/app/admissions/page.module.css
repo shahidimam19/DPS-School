@@ -1,0 +1,165 @@
+.noticeBanner {
+    background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    color: white;
+    padding: 14px 0;
+    text-align: center;
+    font-size: 15px;
+}
+
+.stepsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.stepCard {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stepCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--primary-light));
+}
+
+.stepCard:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stepNum {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0 auto 16px;
+}
+
+.stepCard h4 {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.stepCard p {
+    color: var(--gray-500);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.formSection {
+    background: var(--gray-50);
+}
+
+.formWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.formInfo h2 {
+    font-size: clamp(24px, 3vw, 34px);
+    margin: 12px 0 20px;
+}
+
+.formInfo p {
+    color: var(--gray-600);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.infoPoints {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.infoPoint {
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--gray-700);
+    line-height: 1.5;
+}
+
+.formCard {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+}
+
+.formTitle {
+    font-size: 17px;
+    color: var(--primary);
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gray-100);
+    margin-bottom: 20px;
+}
+
+.successMsg {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.successIcon {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.successMsg h3 {
+    font-size: 28px;
+    color: var(--success);
+    margin-bottom: 12px;
+}
+
+.successMsg p {
+    color: var(--gray-600);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+    .formWrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .stepsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .stepsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .formCard {
+        padding: 24px 16px;
+    }
+
+    .noticeBanner {
+        font-size: 13px;
+        padding: 12px 0;
+    }
+}

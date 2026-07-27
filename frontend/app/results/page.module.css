@@ -1,0 +1,128 @@
+.searchBox {
+    background: var(--gray-50);
+    border-radius: var(--radius-xl);
+    padding: 48px;
+    text-align: center;
+    margin-bottom: 48px;
+    box-shadow: var(--shadow);
+}
+
+.searchBox h2 {
+    font-size: 32px;
+    margin: 12px 0 8px;
+}
+
+.searchBox p {
+    color: var(--gray-500);
+    margin-bottom: 28px;
+}
+
+.searchForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.searchInputs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.resultsArea {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.resultCard {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.resultHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.studentName {
+    font-size: 22px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.resultMeta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: var(--gray-600);
+}
+
+.resultMeta span {
+    background: var(--gray-100);
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.overallResult {
+    text-align: center;
+}
+
+.percentage {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.marks {
+    font-size: 14px;
+    color: var(--gray-500);
+}
+
+.remarks {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: var(--gray-50);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    color: var(--gray-600);
+}
+
+@media (max-width: 768px) {
+    .searchInputs {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .searchBox {
+        padding: 28px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .searchInputs {
+        grid-template-columns: 1fr;
+    }
+
+    .resultHeader {
+        flex-direction: column;
+    }
+
+    .overallResult {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+    }
+
+    .resultCard {
+        padding: 20px 16px;
+    }
+}
